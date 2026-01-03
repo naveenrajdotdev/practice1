@@ -3,7 +3,7 @@ import java.util.Scanner;
 class ageClassification{
 public static void main(String args[]){
        Scanner obj=new Scanner(System.in);
-       System.out.println("Enter a age");
+       System.out.println("Enter Naveen's age");
        int age=obj.nextInt();
        if ((age>=1) && (age<=10))
        {
